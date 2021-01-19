@@ -34,10 +34,10 @@ Video game testers are essential in the game development process! These people t
 
 * Additional roles
 Besides the game development roles mentioned above, larger studios may have the capacity to bring on a number of additional specialists, such as:
-- Quest designers
-- Combat designers
-- Writers
-- Interpreters and translators
+a. * Quest designers
+b. * Combat designers
+c. - Writers
+d. - Interpreters and translators
 Later in the game development process, the product team plays more of a role, helping to handle the marketing and distribution of the game.
 
 
