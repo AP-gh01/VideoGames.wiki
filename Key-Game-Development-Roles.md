@@ -33,13 +33,4 @@ The sound experts develop realistic sound effects, record voice-overs/dialogue b
 Video game testers are essential in the game development process! These people test games, look for bugs and ensure the game runs smoothly and instructions are clear for players. They report errors to the dev team in what's sometimes known as a bug sheet.
 
 * Additional roles
-Besides the game development roles mentioned above, larger studios may have the capacity to bring on a number of additional specialists, such as:
-a. * Quest designers
-b. * Combat designers
-c. - Writers
-d. - Interpreters and translators
-Later in the game development process, the product team plays more of a role, helping to handle the marketing and distribution of the game.
-
-
-
-
+Besides the game development roles mentioned above, larger studios may have the capacity to bring on a number of additional specialists, such as: Quest designers, Combat designers, Writers, Interpreters and translators, Later in the game development process, the product team plays more of a role, helping to handle the marketing and distribution of the game.
