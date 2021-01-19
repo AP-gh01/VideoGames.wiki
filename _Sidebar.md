@@ -4,7 +4,7 @@
 
 **Game Development**
 
-* [Pre Production](htttps://github.com/AP-gh01/VideoGames/wiki/Pre-Production)
+* [Pre-Production](htttps://github.com/AP-gh01/VideoGames/wiki/Pre-Production)
 
 * [Production](htttps://github.com/AP-gh01/VideoGames/wiki/Production)
 
