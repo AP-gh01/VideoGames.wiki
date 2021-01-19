@@ -4,10 +4,10 @@
 
 **Game Development**
 
-* [Pre-Production](htttps://github.com/AP-gh01/VideoGames/wiki/Pre-Production)
+* [Pre-Production](Pre-Production)
 
-* [Production](htttps://github.com/AP-gh01/VideoGames/wiki/Production)
+* [Production](Production)
 
-* [Production Milestones](htttps://github.com/AP-gh01/VideoGames/wiki/Production-Milestones)
+* [Production Milestones](Production-Milestones)
 
-* [Post-production](htttps://github.com/AP-gh01/VideoGames/wiki/Post-Production)
+* [Post-production](Post-Production)
