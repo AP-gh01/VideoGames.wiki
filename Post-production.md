@@ -1,3 +1,0 @@
-Once production is complete and the game has shipped, the game development process continues with some team members being relegated to maintenance (fixing bugs, creating patches) or creating bonus or downloadable content (DLC). Others may move onto the sequel or the next project.
-
-A post-mortem or debrief may be held to discuss what worked/didn’t work and determine what could be done better next time. All the design documents, assets and code are finalized, gathered and stored, in case they are needed in the future.
