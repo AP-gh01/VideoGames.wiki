@@ -7,14 +7,14 @@ A Game Design Document (GDD) is essentially the game's north star. It’s a livi
 
 The GDD includes things like:
 
-1.The idea or concept
-2.Genre
-3.Story and characters
-4.Core game mechanics 
-5.Gameplay
-6.Level and world design
-7.Art and/or sketches
-8.Monetization strategy
+* The idea or concept
+* Genre
+* Story and characters
+* Core game mechanics 
+* Gameplay
+* Level and world design
+* Art and/or sketches
+* Monetization strategy
 
 
 Prototyping
