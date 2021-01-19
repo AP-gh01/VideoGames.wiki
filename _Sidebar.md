@@ -1,8 +1,8 @@
 **Wiki**
 
-* [Home] (https://github.com/AP-gh01/VideoGames/wiki)
+* [Home](https://github.com/AP-gh01/VideoGames/wiki)
 
-**Game Development**(https://github.com/AP-gh01/VideoGames/wiki/Video-Game-Development)
+**Game Development**
 
 * [Pre Production](htttps://github.com/AP-gh01/VideoGames/wiki/Pre-Production)
 
